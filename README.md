@@ -67,8 +67,7 @@ Vehicle speed/range error; crossing-user detection precision/recall; conflict pr
 ## Safety and limitations
 This is an educational engineering PoC, not a certified road-safety product. Do not install it on public roads or use it to control traffic without road-authority approval, safety engineering, calibration, cybersecurity review and controlled validation. The stopping-distance model assumes a level road and constant friction; real braking depends on grade, tyres, brakes, load, weather, road surface and driver response. No crash reduction, detection accuracy or field performance is claimed.
 
-## Demo and pitch
-Add evaluator-accessible demo video and pitch deck links after those files are final.
+
 
 ## Team
-Add team member names, roles and institutional details before submission.
+Alpha
