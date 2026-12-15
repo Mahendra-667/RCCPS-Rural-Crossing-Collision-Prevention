@@ -1,0 +1,9 @@
+scenario,speed_kmh,distance_m,user_type,occupancy_s,present,communication,radar,crossing_sensor
+empty_crossing,45,100,none,0,false,true,true,true
+pedestrian_entering,55,65,pedestrian,5,true,true,true,true
+pedestrian_occupying,70,35,pedestrian,7,true,true,true,true
+tractor_side_road,50,45,tractor,6,true,true,true,true
+fast_approach,90,55,cyclist,8,true,true,true,true
+communication_loss,60,70,pedestrian,6,true,false,true,true
+radar_failure,60,70,pedestrian,6,true,true,false,true
+crossing_sensor_failure,40,50,unknown,0,false,true,true,false
